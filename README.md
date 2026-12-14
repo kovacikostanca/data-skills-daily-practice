@@ -1,6 +1,6 @@
-# SQL & Python Daily Practice
+# Data Skills Daily Practice
 
-A running log of small SQL and Python lessons and exercises - queries solved, scripts written, and concepts re-explained in my own words. This isn't a polished portfolio repo; it's where I rebuild and maintain fluency through consistent, low-pressure practice.
+A running log of small SQL, Python, Power BI, etc lessons and exercises - queries solved, scripts written, and concepts re-explained in my own words. This isn't a polished portfolio repo; it's where I rebuild and maintain fluency through consistent, low-pressure practice.
 
 ## Why this exists
 
@@ -26,6 +26,8 @@ sql-python-daily-practice/
 │   └── (files, e.g. 'Lesson-01-SQL-Fundamentals)
 ├── python/
 │   └── (files)
+├── powerbi/
+|   └── (files)
 └── notes/
     └── concepts-explained.md   — short write-ups of concepts in my own words
 ```
